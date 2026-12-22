@@ -14,7 +14,7 @@ Created strictly with **HTML5**, **CSS3**, and lightweight **Vanilla JavaScript*
 - **Categorized Technical Skills**: Structured cards for Programming Languages, Frontend, Backend, and Other skills without fabricated proficiency percentages.
 - **Interactive Project Showcase**: Five Flexbox-aligned project cards (`TileVerse Pro`, `Medical Management System`, `Farmer Water Management`, `Smart Learning Progress Tracker`, and `IR Sentinel`) with category filtering and an accessible preview modal.
 - **Experience & Achievements**: Clean timeline showcasing campus ambassador roles and internship experience, followed by academic and technical highlights.
-- **Contact Section & Footer**: GitHub link, clearly marked editable LinkedIn and email placeholders, client-side validated message form, and clean footer navigation.
+- **Contact Section & Footer**: Working GitHub, LinkedIn, and `mailto:` email links, a client-side validated message form, and clean footer navigation.
 - **Fully Responsive & Accessible**: Adapts cleanly across desktop, laptop, tablet, and mobile viewports with zero horizontal overflow, visible focus rings, descriptive `alt` attributes, and `prefers-reduced-motion` support.
 
 ## Technologies Used
@@ -53,11 +53,11 @@ No installation, build tool, or server is required:
 Before publishing publicly on GitHub or LinkedIn, replace these editable placeholders in `index.html`:
 
 - **Profile Photo**: Save your headshot inside `images/` and update the `src` on `.portrait-image` in `index.html`.
-- **LinkedIn URL**: Replace the placeholder text inside `#linkedin-placeholder` and the footer LinkedIn link with your exact profile URL.
-- **Email Address**: Replace `your.email@example.com` inside `#email-placeholder` with your public contact email.
 - **Project GitHub Links**: Update each project card's GitHub link once individual repositories are published.
 
 ## Author
 
 - **Nikitha Boddana** — B.Tech Information Technology Student, JNTU College of Engineering, Vizianagaram
 - **GitHub**: [github.com/nikithaboddana-stack](https://github.com/nikithaboddana-stack)
+- **LinkedIn**: [linkedin.com/in/nikitha-boddana-41574537b](https://www.linkedin.com/in/nikitha-boddana-41574537b)
+- **Email**: [nikithaboddana@gmail.com](mailto:nikithaboddana@gmail.com)

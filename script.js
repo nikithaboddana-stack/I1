@@ -300,7 +300,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       formFeedback.textContent =
-        `Thank you, ${name}. This static portfolio preview validated your message locally — add your email link in index.html to connect submissions.`;
+        `Thank you, ${name}. Your message has been validated locally — please reach out directly at nikithaboddana@gmail.com.`;
       contactForm.reset();
     });
   }
