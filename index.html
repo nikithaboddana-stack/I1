@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nikitha Boddana Portfolio</title>
+    <meta
+      name="description"
+      content="Personal developer portfolio for Nikitha Boddana, an aspiring Full Stack Developer and third-year Information Technology student, built purely with HTML5, CSS3, and Vanilla JavaScript."
+    />
+    <meta property="og:title" content="Nikitha Boddana Portfolio" />
+    <meta
+      property="og:description"
+      content="Personal developer portfolio for Nikitha Boddana, an aspiring Full Stack Developer and third-year Information Technology student, built purely with HTML5, CSS3, and Vanilla JavaScript."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#09090d" />
+
+    <!-- Distinctive typography pairing: Bricolage Grotesque + DM Sans + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Pure CSS3 Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Soft ambient background illumination -->
+    <div class="ambient-bg" aria-hidden="true">
+      <div class="ambient-glow ambient-glow-violet"></div>
+      <div class="ambient-glow ambient-glow-blue"></div>
+      <div class="ambient-grid"></div>
+    </div>
+
+    <!-- Header & Sticky Navigation -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand-logo" aria-label="Nikitha Boddana Home">NB</a>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link is-active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary btn-sm header-cta">Let's Connect</a>
+          <button
+            type="button"
+            class="mobile-menu-toggle"
+            id="mobile-menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+          >
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Responsive Mobile Navigation Drawer -->
+      <div class="mobile-nav-drawer" id="mobile-nav-drawer" hidden>
+        <nav aria-label="Mobile navigation">
+          <ul class="mobile-nav-list">
+            <li><a href="#home" class="mobile-nav-link is-active">Home</a></li>
+            <li><a href="#about" class="mobile-nav-link">About</a></li>
+            <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+            <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+            <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+          </ul>
+          <a href="#contact" class="btn btn-primary mobile-nav-cta">Let's Connect</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero-section" id="home" aria-labelledby="hero-heading">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 id="hero-heading" class="hero-title">
+              Nikitha <span class="text-gradient">Boddana</span>
+            </h1>
+            <p class="hero-tagline">Building Digital Experiences That Matter.</p>
+            <p class="hero-description">
+              I'm an aspiring Full Stack Developer passionate about transforming ideas into
+              meaningful digital experiences through technology, creativity and problem-solving.
+            </p>
+
+            <div class="hero-tech-row" aria-label="Primary technologies">
+              <span>Python</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>Java</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>JavaScript</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>React.js</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>Django</span>
+            </div>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                <span>Explore My Work</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+            </div>
+
+            <p class="availability-note">
+              Available for web development and full-stack internships
+            </p>
+          </div>
+
+          <div class="hero-media reveal reveal-delay">
+            <!--
+              REPLACEABLE PROFILE PHOTOGRAPH PLACEHOLDER
+              To use your real photograph, save your photo inside the images/ folder
+              (for example, images/nikitha-profile.jpg) and update the src attribute below.
+            -->
+            <figure class="portrait-frame">
+              <img
+                src="images/profile-placeholder.svg"
+                alt="Replaceable profile photograph placeholder for Nikitha Boddana"
+                width="600"
+                height="720"
+                class="portrait-image"
+                referrerpolicy="no-referrer"
+              />
+              <figcaption class="portrait-caption">
+                <span>Nikitha Boddana</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span>B.Tech IT, JNTU-GV</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Subtle Section Divider Ribbon -->
+      <div class="marquee-strip" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Full Stack Development</span>
+          <span class="sep">·</span>
+          <span>Problem Solving</span>
+          <span class="sep">·</span>
+          <span>Information Technology</span>
+          <span class="sep">·</span>
+          <span>Clean Web Interfaces</span>
+          <span class="sep">·</span>
+          <span>Continuous Learning</span>
+          <span class="sep">·</span>
+          <span>Full Stack Development</span>
+          <span class="sep">·</span>
+          <span>Problem Solving</span>
+          <span class="sep">·</span>
+          <span>Information Technology</span>
+          <span class="sep">·</span>
+          <span>Clean Web Interfaces</span>
+          <span class="sep">·</span>
+          <span>Continuous Learning</span>
+          <span class="sep">·</span>
+        </div>
+      </div>
+
+      <!-- About Section -->
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">About</p>
+            <h2 id="about-heading" class="section-title">Beyond The Code.</h2>
+          </div>
+
+          <div class="about-layout">
+            <div class="about-prose reveal">
+              <p>
+                I'm Nikitha Boddana, a third-year Information Technology student at JNTU College of
+                Engineering, Vizianagaram.
+              </p>
+              <p>
+                I'm passionate about full-stack development and enjoy transforming ideas into
+                practical software solutions. I continuously explore new technologies, strengthen my
+                programming skills and work on projects that solve real-world problems.
+              </p>
+              <p>
+                I believe in learning by building, improving through challenges and creating
+                technology that makes a difference.
+              </p>
+            </div>
+
+            <div class="about-highlights reveal reveal-delay">
+              <ul class="highlight-list">
+                <li class="highlight-item">
+                  <span class="highlight-index">01</span>
+                  <div class="highlight-text">
+                    <h3>Full Stack Development</h3>
+                    <p>Connecting responsive user interfaces with structured backend logic.</p>
+                  </div>
+                </li>
+                <li class="highlight-item">
+                  <span class="highlight-index">02</span>
+                  <div class="highlight-text">
+                    <h3>Problem Solving</h3>
+                    <p>Approaching challenges systematically through data structures and algorithms.</p>
+                  </div>
+                </li>
+                <li class="highlight-item">
+                  <span class="highlight-index">03</span>
+                  <div class="highlight-text">
+                    <h3>Continuous Learning</h3>
+                    <p>Expanding core engineering skills through hands-on building and exploration.</p>
+                  </div>
+                </li>
+                <li class="highlight-item">
+                  <span class="highlight-index">04</span>
+                  <div class="highlight-text">
+                    <h3>Creative Thinking</h3>
+                    <p>Shaping practical ideas into clean, thoughtful digital experiences.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="stats-strip reveal" aria-label="Key academic and portfolio metrics">
+            <div class="stat-item">
+              <span class="stat-value">9.24</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">25+</span>
+              <span class="stat-label">LeetCode Problems Solved</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">5</span>
+              <span class="stat-label">Featured Projects</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Skills Section -->
+      <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Capabilities</p>
+            <h2 id="skills-heading" class="section-title">Technical Skills.</h2>
+            <p class="section-subtitle">
+              A focused foundation spanning languages, modern frontend development, Django backend
+              workflows, and core computer science fundamentals.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card reveal">
+              <div class="skill-card-head">
+                <span class="skill-index">01</span>
+                <h3>Programming Languages</h3>
+              </div>
+              <ul class="tech-tag-list">
+                <li>Python</li>
+                <li>Java</li>
+                <li>C</li>
+                <li>C++</li>
+                <li>C# (Currently Learning)</li>
+              </ul>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card-head">
+                <span class="skill-index">02</span>
+                <h3>Frontend</h3>
+              </div>
+              <ul class="tech-tag-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>React.js</li>
+              </ul>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card-head">
+                <span class="skill-index">03</span>
+                <h3>Backend</h3>
+              </div>
+              <ul class="tech-tag-list">
+                <li>Django</li>
+              </ul>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card-head">
+                <span class="skill-index">04</span>
+                <h3>Other</h3>
+              </div>
+              <ul class="tech-tag-list">
+                <li>Data Structures and Algorithms</li>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>Problem Solving</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Showcase Section -->
+      <section class="section" id="projects" aria-labelledby="projects-heading">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div class="section-header">
+              <p class="section-kicker">Portfolio</p>
+              <h2 id="projects-heading" class="section-title">Selected Works.</h2>
+            </div>
+
+            <!-- Interactive Category Filter Tabs -->
+            <div class="filter-tabs" role="group" aria-label="Filter projects by technology focus">
+              <button type="button" class="filter-tab is-active" data-filter="all">All</button>
+              <button type="button" class="filter-tab" data-filter="web">Web</button>
+              <button type="button" class="filter-tab" data-filter="java">Java</button>
+              <button type="button" class="filter-tab" data-filter="mobile">Mobile</button>
+            </div>
+          </div>
+
+          <!-- Flexbox Project Card Row Layout -->
+          <div class="projects-grid" id="projects-grid">
+            <!-- Project 01 -->
+            <article class="project-card reveal" data-category="web">
+              <div class="project-media">
+                <img
+                  src="images/tileverse-pro.jpg"
+                  alt="Geometric slate and porcelain tile pattern grid representing TileVerse Pro"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="project-media-scrim" aria-hidden="true"></div>
+                <span class="project-number">01</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">TileVerse Pro</h3>
+                <p class="project-description">
+                  A tile browsing and visualization platform designed to explore different tile
+                  patterns and layouts.
+                </p>
+                <p class="project-tech">
+                  <span>TypeScript</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>HTML</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>CSS</span>
+                </p>
+                <div class="project-links">
+                  <button
+                    type="button"
+                    class="project-link-primary"
+                    data-project-index="0"
+                  >
+                    <span>View Project</span>
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </button>
+                  <a
+                    href="https://github.com/nikithaboddana-stack"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link-secondary"
+                    aria-label="GitHub profile placeholder for TileVerse Pro"
+                  >
+                    GitHub Link
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 02 -->
+            <article class="project-card reveal" data-category="java">
+              <div class="project-media">
+                <img
+                  src="images/medical-management.jpg"
+                  alt="Minimalist layered smoked-glass panels representing the Medical Management System"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="project-media-scrim" aria-hidden="true"></div>
+                <span class="project-number">02</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Medical Management System</h3>
+                <p class="project-description">
+                  A Java-based application designed to organize medical records, doctor appointments
+                  and hospital-related information.
+                </p>
+                <p class="project-tech">
+                  <span>Java</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Advanced Java</span>
+                </p>
+                <div class="project-links">
+                  <button
+                    type="button"
+                    class="project-link-primary"
+                    data-project-index="1"
+                  >
+                    <span>View Project</span>
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </button>
+                  <a
+                    href="https://github.com/nikithaboddana-stack"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link-secondary"
+                    aria-label="GitHub profile placeholder for Medical Management System"
+                  >
+                    GitHub Link
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 03 -->
+            <article class="project-card reveal" data-category="mobile">
+              <div class="project-media">
+                <img
+                  src="images/farmer-water.jpg"
+                  alt="Aerial view of precision agricultural irrigation channels at twilight representing Farmer Water Management"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="project-media-scrim" aria-hidden="true"></div>
+                <span class="project-number">03</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Farmer Water Management</h3>
+                <p class="project-description">
+                  A Flutter-based application focused on agricultural irrigation and water usage
+                  management.
+                </p>
+                <p class="project-tech">
+                  <span>Flutter</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Dart</span>
+                </p>
+                <div class="project-links">
+                  <button
+                    type="button"
+                    class="project-link-primary"
+                    data-project-index="2"
+                  >
+                    <span>View Project</span>
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </button>
+                  <a
+                    href="https://github.com/nikithaboddana-stack"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link-secondary"
+                    aria-label="GitHub profile placeholder for Farmer Water Management"
+                  >
+                    GitHub Link
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 04 -->
+            <article class="project-card reveal" data-category="web java">
+              <div class="project-media">
+                <img
+                  src="images/learning-tracker.jpg"
+                  alt="Ascending dark geometric milestone blocks symbolizing Smart Learning Progress Tracker"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="project-media-scrim" aria-hidden="true"></div>
+                <span class="project-number">04</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Smart Learning Progress Tracker</h3>
+                <p class="project-description">
+                  A learning and progress tracking application designed to help users organize goals
+                  and monitor learning progress.
+                </p>
+                <p class="project-tech">
+                  <span>Java</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>TypeScript</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>CSS</span>
+                </p>
+                <div class="project-links">
+                  <button
+                    type="button"
+                    class="project-link-primary"
+                    data-project-index="3"
+                  >
+                    <span>View Project</span>
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </button>
+                  <a
+                    href="https://github.com/nikithaboddana-stack"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link-secondary"
+                    aria-label="GitHub profile placeholder for Smart Learning Progress Tracker"
+                  >
+                    GitHub Link
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 05 -->
+            <article class="project-card reveal" data-category="web">
+              <div class="project-media">
+                <img
+                  src="images/ir-sentinel.jpg"
+                  alt="Precision optical infrared sensor lens macro photo representing IR Sentinel"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="project-media-scrim" aria-hidden="true"></div>
+                <span class="project-number">05</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">IR Sentinel</h3>
+                <p class="project-description">
+                  An infrared movement monitoring and alert application designed for monitoring
+                  fields and premises.
+                </p>
+                <p class="project-tech">
+                  <span>TypeScript</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>CSS</span>
+                </p>
+                <div class="project-links">
+                  <button
+                    type="button"
+                    class="project-link-primary"
+                    data-project-index="4"
+                  >
+                    <span>View Project</span>
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </button>
+                  <a
+                    href="https://github.com/nikithaboddana-stack"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link-secondary"
+                    aria-label="GitHub profile placeholder for IR Sentinel"
+                  >
+                    GitHub Link
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section class="section section-alt" id="experience" aria-labelledby="experience-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Journey</p>
+            <h2 id="experience-heading" class="section-title">Experience &amp; Journey.</h2>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item reveal">
+              <span class="timeline-number">01</span>
+              <div class="timeline-content">
+                <h3>Techbiz Campus Ambassador</h3>
+                <p class="timeline-role">Student Leadership &amp; Technical Outreach</p>
+              </div>
+            </li>
+            <li class="timeline-item reveal">
+              <span class="timeline-number">02</span>
+              <div class="timeline-content">
+                <h3>SmartBridge Student Ambassador</h3>
+                <p class="timeline-role">Campus Community &amp; Learning Engagement</p>
+              </div>
+            </li>
+            <li class="timeline-item reveal">
+              <span class="timeline-number">03</span>
+              <div class="timeline-content">
+                <h3>SOC Analyst Internship</h3>
+                <p class="timeline-role">Security Operations Internship</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Achievements Section -->
+      <section class="section" id="achievements" aria-labelledby="achievements-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Highlights</p>
+            <h2 id="achievements-heading" class="section-title">Achievements.</h2>
+          </div>
+
+          <div class="achievements-grid">
+            <article class="achievement-card reveal">
+              <span class="achievement-value">9.24</span>
+              <h3 class="achievement-label">CGPA</h3>
+              <p class="achievement-note">Academic performance in Information Technology</p>
+            </article>
+
+            <article class="achievement-card reveal">
+              <span class="achievement-value">25+</span>
+              <h3 class="achievement-label">LeetCode Problems Solved</h3>
+              <p class="achievement-note">Consistent algorithmic problem-solving practice</p>
+            </article>
+
+            <article class="achievement-card reveal">
+              <span class="achievement-value">Hackathon</span>
+              <h3 class="achievement-label">Hackathon Participation</h3>
+              <p class="achievement-note">Hands-on collaborative building and prototyping</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="section section-alt" id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="contact-layout">
+            <div class="contact-info reveal">
+              <p class="section-kicker">Contact</p>
+              <h2 id="contact-heading" class="section-title">
+                Let's Create Something Meaningful.
+              </h2>
+              <p class="contact-description">
+                I'm always excited to connect with developers, explore opportunities and collaborate
+                on innovative projects.
+              </p>
+
+              <ul class="contact-channels">
+                <li class="contact-channel-item">
+                  <span class="channel-label">GitHub</span>
+                  <a
+                    href="https://github.com/nikithaboddana-stack"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="channel-value channel-link"
+                  >
+                    github.com/nikithaboddana-stack
+                  </a>
+                </li>
+                <li class="contact-channel-item">
+                  <span class="channel-label">LinkedIn</span>
+                  <!-- Replace href with your exact LinkedIn profile URL -->
+                  <span class="channel-value channel-placeholder" id="linkedin-placeholder">
+                    Add LinkedIn profile URL (editable placeholder)
+                  </span>
+                </li>
+                <li class="contact-channel-item">
+                  <span class="channel-label">Email</span>
+                  <!-- Replace with your public contact email address -->
+                  <span class="channel-value channel-placeholder" id="email-placeholder">
+                    your.email@example.com (editable placeholder)
+                  </span>
+                </li>
+              </ul>
+
+              <div class="contact-actions">
+                <a
+                  href="https://github.com/nikithaboddana-stack"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                  </svg>
+                  <span>Visit GitHub</span>
+                </a>
+                <a href="#message-form" class="btn btn-secondary">Send a Message</a>
+              </div>
+            </div>
+
+            <form class="contact-form reveal reveal-delay" id="message-form" novalidate>
+              <div class="form-group">
+                <label for="sender-name">Your Name</label>
+                <input
+                  type="text"
+                  id="sender-name"
+                  name="name"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="sender-email">Email Address</label>
+                <input
+                  type="email"
+                  id="sender-email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="sender-message">Message</label>
+                <textarea
+                  id="sender-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Tell me about your project or opportunity..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Prepare Message</button>
+              <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <p class="footer-name">Nikitha Boddana</p>
+          <p class="footer-role">Full Stack Developer</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer quick navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-socials">
+          <a
+            href="https://github.com/nikithaboddana-stack"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+          <span class="sep" aria-hidden="true">·</span>
+          <a href="#linkedin-placeholder">LinkedIn (Placeholder)</a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2026 Nikitha Boddana. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Interactive Project Preview Modal -->
+    <div
+      class="modal-backdrop"
+      id="project-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-project-title"
+      hidden
+    >
+      <div class="modal-dialog">
+        <button
+          type="button"
+          class="modal-close"
+          id="modal-close-btn"
+          aria-label="Close project preview"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <div class="modal-media">
+          <img
+            id="modal-project-image"
+            src="images/tileverse-pro.jpg"
+            alt=""
+            width="800"
+            height="600"
+            referrerpolicy="no-referrer"
+          />
+        </div>
+
+        <div class="modal-body">
+          <p class="modal-kicker" id="modal-project-number">Project 01</p>
+          <h3 class="modal-title" id="modal-project-title">TileVerse Pro</h3>
+          <p class="modal-description" id="modal-project-description"></p>
+          <p class="modal-tech" id="modal-project-tech"></p>
+          <p class="modal-note">
+            Repository URL placeholder — update this project's link once published on GitHub.
+          </p>
+          <div class="modal-actions">
+            <a
+              href="https://github.com/nikithaboddana-stack"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-sm"
+            >
+              Visit GitHub Profile
+            </a>
+            <button type="button" class="btn btn-secondary btn-sm" id="modal-close-secondary">
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightweight Vanilla JavaScript -->
+    <script src="script.js" defer></script>
+  </body>
+</html>

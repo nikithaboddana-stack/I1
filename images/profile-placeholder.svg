@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720" role="img" aria-labelledby="profilePlaceholderTitle profilePlaceholderDesc">
+  <title id="profilePlaceholderTitle">Profile Photograph Placeholder for Nikitha Boddana</title>
+  <desc id="profilePlaceholderDesc">Minimal geometric portrait placeholder frame ready to be replaced with a personal headshot photograph.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141420"/>
+      <stop offset="50%" stop-color="#0f101a"/>
+      <stop offset="100%" stop-color="#12172a"/>
+    </linearGradient>
+    <radialGradient id="violetGlow" cx="25%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="80%" cy="75%" r="55%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="silhouetteGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a2d42"/>
+      <stop offset="100%" stop-color="#171926"/>
+    </linearGradient>
+    <clipPath id="frameClip">
+      <rect x="0" y="0" width="600" height="720" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <rect width="600" height="720" fill="url(#bgGrad)"/>
+    <rect width="600" height="720" fill="url(#violetGlow)"/>
+    <rect width="600" height="720" fill="url(#blueGlow)"/>
+
+    <!-- Subtle editorial grid lines -->
+    <g stroke="rgba(255,255,255,0.035)" stroke-width="1">
+      <line x1="150" y1="0" x2="150" y2="720"/>
+      <line x1="300" y1="0" x2="300" y2="720"/>
+      <line x1="450" y1="0" x2="450" y2="720"/>
+      <line x1="0" y1="180" x2="600" y2="180"/>
+      <line x1="0" y1="360" x2="600" y2="360"/>
+      <line x1="0" y1="540" x2="600" y2="540"/>
+    </g>
+
+    <!-- Delicate framing arcs -->
+    <circle cx="300" cy="310" r="196" fill="none" stroke="url(#ringGrad)" stroke-width="1" stroke-dasharray="4 8"/>
+    <circle cx="300" cy="310" r="154" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+
+    <!-- Minimal geometric portrait silhouette placeholder -->
+    <circle cx="300" cy="268" r="76" fill="url(#silhouetteGrad)" stroke="rgba(167,139,250,0.28)" stroke-width="1.2"/>
+    <path d="M138 566 C138 456 208 386 300 386 C392 386 462 456 462 566 L462 720 L138 720 Z" fill="url(#silhouetteGrad)" stroke="rgba(96,165,250,0.22)" stroke-width="1.2"/>
+
+    <!-- Subtle initials watermark inside silhouette -->
+    <text x="300" y="284" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="600" letter-spacing="4" fill="#d4d4ec" opacity="0.88">NB</text>
+
+    <!-- Subtle bottom caption -->
+    <rect x="0" y="608" width="600" height="112" fill="rgba(9,9,13,0.68)"/>
+    <line x1="48" y1="608" x2="552" y2="608" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <text x="300" y="654" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" letter-spacing="2" fill="#e4e4f0">PROFILE PHOTO PLACEHOLDER</text>
+    <text x="300" y="682" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#9a9eb2">Replace images/profile-placeholder.svg with your headshot</text>
+  </g>
+</svg>
