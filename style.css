@@ -398,26 +398,47 @@ h4 {
   transition: transform var(--transition-fast), opacity var(--transition-fast);
 }
 
+.mobile-menu-toggle.open .menu-line:nth-child(1),
 .mobile-menu-toggle.is-open .menu-line:nth-child(1) {
   transform: translateY(6.8px) rotate(45deg);
 }
 
+.mobile-menu-toggle.open .menu-line:nth-child(2),
 .mobile-menu-toggle.is-open .menu-line:nth-child(2) {
   opacity: 0;
 }
 
+.mobile-menu-toggle.open .menu-line:nth-child(3),
 .mobile-menu-toggle.is-open .menu-line:nth-child(3) {
   transform: translateY(-6.8px) rotate(-45deg);
 }
 
 .mobile-nav-drawer {
-  border-top: 1px solid var(--border-subtle);
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  border-top: 1px solid transparent;
   background: rgba(11, 11, 18, 0.97);
-  padding: 1.25rem 1.25rem 1.5rem;
+  transition: grid-template-rows var(--transition-base), opacity var(--transition-fast),
+    visibility var(--transition-fast), border-color var(--transition-fast);
 }
 
-.mobile-nav-drawer[hidden] {
-  display: none;
+.mobile-nav-drawer > nav {
+  overflow: hidden;
+  padding: 0 1.25rem;
+  transition: padding var(--transition-base);
+}
+
+.mobile-nav-drawer.open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+  border-top-color: var(--border-subtle);
+}
+
+.mobile-nav-drawer.open > nav {
+  padding: 1.25rem 1.25rem 1.5rem;
 }
 
 .mobile-nav-list {
@@ -802,11 +823,13 @@ h4 {
   background: rgba(139, 92, 246, 0.1);
 }
 
-/* 10. Projects Section (Flexbox Project Card Layout) */
+/* 10. Projects Section (Mobile-First Responsive Flexbox Project Card Layout) */
 .filter-tabs {
-  display: inline-flex;
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.25rem;
+  max-width: 100%;
   padding: 0.3rem;
   background: rgba(18, 19, 28, 0.85);
   border: 1px solid var(--border-subtle);
@@ -815,7 +838,7 @@ h4 {
 
 .filter-tab {
   min-height: 36px;
-  padding: 0.4rem 0.95rem;
+  padding: 0.4rem 0.9rem;
   font-size: 0.86rem;
   font-weight: 500;
   color: var(--text-secondary);
@@ -837,7 +860,7 @@ h4 {
   background: rgba(139, 92, 246, 0.28);
 }
 
-/* Flexbox row layout required by assignment */
+/* Mobile-first Flexbox row layout: 1 column on mobile, 2 on tablet, 3 on desktop */
 .projects-grid {
   display: flex;
   flex-wrap: wrap;
@@ -846,9 +869,9 @@ h4 {
 }
 
 .project-card {
-  flex: 1 1 calc(33.333% - 1rem);
-  min-width: min(100%, 310px);
-  max-width: calc(50% - 0.75rem);
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   background: var(--bg-surface);
@@ -862,8 +885,54 @@ h4 {
     box-shadow var(--transition-fast);
 }
 
+@media (min-width: 768px) {
+  .project-card {
+    flex: 0 0 calc((100% - 1.5rem) / 2);
+  }
+}
+
+@media (min-width: 1024px) {
+  .project-card {
+    flex: 0 0 calc((100% - 3rem) / 3);
+  }
+}
+
 .project-card[hidden] {
   display: none;
+}
+
+.projects-empty {
+  width: 100%;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  color: var(--text-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+}
+
+.project-media-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background:
+    radial-gradient(circle at 25% 25%, rgba(139, 92, 246, 0.24), transparent 60%),
+    radial-gradient(circle at 80% 75%, rgba(59, 130, 246, 0.22), transparent 60%),
+    #121422;
+}
+
+.project-link-disabled {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  white-space: nowrap;
 }
 
 .project-card:hover {
@@ -1396,13 +1465,6 @@ h4 {
 }
 
 /* 17. Responsive Media Queries */
-@media (max-width: 1024px) {
-  .project-card {
-    flex: 1 1 calc(50% - 0.75rem);
-    max-width: calc(50% - 0.75rem);
-  }
-}
-
 @media (max-width: 900px) {
   .primary-nav,
   .header-cta {
@@ -1447,14 +1509,20 @@ h4 {
   }
 }
 
+@media (min-width: 901px) {
+  .mobile-nav-drawer {
+    display: none;
+  }
+}
+
 @media (max-width: 680px) {
   .container {
-    width: min(100% - 1.75rem, var(--container-max));
+    width: min(100% - 1.5rem, var(--container-max));
   }
 
-  .project-card {
-    flex: 1 1 100%;
-    max-width: 100%;
+  .hero-actions .btn,
+  .contact-actions .btn {
+    flex: 1 1 auto;
   }
 
   .timeline-item {
@@ -1473,6 +1541,20 @@ h4 {
   .footer-inner {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+@media (max-width: 420px) {
+  .project-body {
+    padding: 1.25rem;
+  }
+
+  .project-links {
+    flex-wrap: wrap;
+  }
+
+  .channel-value {
+    overflow-wrap: anywhere;
   }
 }
 
